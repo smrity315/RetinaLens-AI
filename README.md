@@ -1,12 +1,12 @@
-# FUNDUS AI: 5-Class Diabetic Retinopathy Screening Research Platform
+# RetinalLens-AI: 5-Class Diabetic Retinopathy Screening Research Platform
 
-**FUNDUS AI** is a full-stack research and educational platform designed for 5-class Diabetic Retinopathy (DR) classification from retinal fundus photographs. The platform uses a PyTorch EfficientNet-B3 model, gives a screening referral recommendation, and provides qualitative visual explanations via Grad-CAM++.
+RetinalLens-AI is a full-stack research and educational platform designed for 5-class Diabetic Retinopathy (DR) classification from retinal fundus photographs. The platform uses a PyTorch EfficientNet-B3 model, gives a screening referral recommendation, and provides qualitative visual explanations via Grad-CAM++.
 
 ---
 
-## ⚠️ Mandatory Research & Educational Disclaimer
+⚠️ Mandatory Research & Educational Disclaimer
 
-> **IMPORTANT:**
+> IMPORTANT:
 > This AI result is for research and educational purposes only and is not a clinical diagnosis. Please consult a qualified eye-care professional for medical evaluation.
 >
 > Grad-CAM++ highlights image regions that contributed most strongly to the model's prediction. It provides qualitative interpretability and does not constitute lesion-level detection or clinical validation.
