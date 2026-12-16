@@ -1,0 +1,10 @@
+# Render Blueprint: one free web service running the Docker image (API + frontend).
+services:
+  - type: web
+    name: fundus-ai
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
